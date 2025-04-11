@@ -1,0 +1,13 @@
+3
+Basic_Sorcery Gretchen 204 19 2
+Fireball 40.6 fire
+Stupefy 60.23 memory_loss
+Devils_Tome Voldemort 1938 1 3
+Devils_Curse 20.45 death
+Devils_Poison 45.2 poison
+Devils_Fire 21.7 fire
+Book_of_Fire PyroMaster 1890 3 4
+Fire_Blast 89.8 fire
+Afterburn 77.2 fire
+Flash_Fire 20.4 fire
+Flamethrower 25.89 fire
